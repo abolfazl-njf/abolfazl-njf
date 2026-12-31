@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Abolfazl Najafi 👋
 
-<!--
-**abolfazl-njf/abolfazl-njf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student interested in computational research and algorithm development.
 
-Here are some ideas to get you started:
+### Research Interests
+- Machine Learning
+- Bioinformatics
+- Nature-Inspired Optimization
+- Computational Intelligence
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Interests
+- Python
+- Machine Learning and Data Analysis
+- Algorithm Design and Optimization
+- Scientific Computing
+
+### Current Focus
+Exploring computational methods, developing optimization algorithms, and building reproducible research implementations.
+
+---
+
+*Interested in research collaborations and computational projects.*
